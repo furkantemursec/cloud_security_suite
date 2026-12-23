@@ -12,3 +12,5 @@ Usage
 
 bash
 python security_suite.py
+
+Author: Furkan - Dec 2026
